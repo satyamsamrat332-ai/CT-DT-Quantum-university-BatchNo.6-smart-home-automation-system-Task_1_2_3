@@ -5,5 +5,5 @@
 - 
 - **Task 2 :** https://sites.google.com/view/smart-home-shaurya01/full-page-embed
 - 
-- **Task 3 :** [Yahan teesra link paste karein]
+- **Task 3 :** https://github.com/satyamsamrat332-ai/CT-DT-Quantum-university-BatchNo.6-smart-home-automation-system-Task_1_2_3/blob/main/cjm.pdf
 -
